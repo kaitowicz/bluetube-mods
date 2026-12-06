@@ -8,7 +8,8 @@
       "desc": "Animacja tła — plik JS z funkcją drawMod_<id>.",
       "version": "1.0.0",
       "file": "anim-beams.zip",
-      "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/anim-beams.zip"
+      "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/anim-beams.zip",
+      "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/anim-beams.webp"
     },
     {
       "id": "anim-ember",
@@ -17,7 +18,8 @@
       "desc": "Animacja tła — plik JS z funkcją drawMod_<id>.",
       "version": "1.0.0",
       "file": "anim-ember.zip",
-      "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/anim-ember.zip"
+      "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/anim-ember.zip",
+      "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/anim-ember.webp"
     },
     {
       "id": "anim-galaxy",
@@ -26,7 +28,8 @@
       "desc": "Animacja tła — plik JS z funkcją drawMod_<id>.",
       "version": "1.0.0",
       "file": "anim-galaxy.zip",
-      "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/anim-galaxy.zip"
+      "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/anim-galaxy.zip",
+      "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/anim-galaxy.webp"
     },
     {
       "id": "anim-matrix",
