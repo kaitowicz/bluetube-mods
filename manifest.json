@@ -430,6 +430,16 @@
       "file": "ptheme-sunset.zip",
       "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/ptheme-sunset.zip",
       "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/ptheme-sunset.webp"
+    },
+    {
+      "id": "lang-fr",
+      "kind": "lang",
+      "name": "Français",
+      "desc": "Paczka językowa — pełne tłumaczenie interfejsu (271 kluczy).",
+      "version": "1.0.0",
+      "file": "lang-fr.zip",
+      "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/lang-fr.zip",
+      "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/lang-fr.webp"
     }
   ]
 }
