@@ -12,6 +12,16 @@
    "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/anim-beams.webp"
   },
   {
+   "id": "anim-bmw",
+   "kind": "anim",
+   "name": "BMW",
+   "desc": "Animacja tła — plik JS z funkcją drawMod_<id>.",
+   "version": "1.0.0",
+   "file": "anim-bmw.zip",
+   "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/anim-bmw.zip",
+   "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/anim-bmw.webp"
+  },
+  {
    "id": "anim-borealis",
    "kind": "anim",
    "name": "Borealis",
@@ -130,6 +140,16 @@
    "file": "btheme-arctic.zip",
    "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/btheme-arctic.zip",
    "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/btheme-arctic.webp"
+  },
+  {
+   "id": "btheme-bmw",
+   "kind": "btheme",
+   "name": "BMW",
+   "desc": "Paleta kolorów animowanego tła (blobs/dust/stars/viz).",
+   "version": "1.0.0",
+   "file": "btheme-bmw.zip",
+   "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/btheme-bmw.zip",
+   "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/btheme-bmw.webp"
   },
   {
    "id": "btheme-candy",
@@ -282,6 +302,16 @@
    "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/lang-fr.webp"
   },
   {
+   "id": "ptheme-bmw",
+   "kind": "ptheme",
+   "name": "BMW",
+   "desc": "Własny układ dolnego paska odtwarzacza — czysty CSS (mods/pthemes).",
+   "version": "1.0.0",
+   "file": "ptheme-bmw.zip",
+   "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/ptheme-bmw.zip",
+   "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/ptheme-bmw.webp"
+  },
+  {
    "id": "ptheme-compact",
    "kind": "ptheme",
    "name": "Compact",
@@ -370,6 +400,16 @@
    "file": "ptheme-synthwave.zip",
    "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/ptheme-synthwave.zip",
    "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/ptheme-synthwave.webp"
+  },
+  {
+   "id": "qtheme-bmw",
+   "kind": "qtheme",
+   "name": "BMW",
+   "desc": "Własny wygląd panelu kolejki — czysty CSS (mods/qthemes).",
+   "version": "1.0.0",
+   "file": "qtheme-bmw.zip",
+   "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/qtheme-bmw.zip",
+   "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/qtheme-bmw.webp"
   },
   {
    "id": "qtheme-compact",
@@ -472,6 +512,16 @@
    "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/qtheme-wide.webp"
   },
   {
+   "id": "theme-bmw",
+   "kind": "theme",
+   "name": "BMW",
+   "desc": "Pełna paleta kolorów interfejsu — JSON z polami colors/vars.",
+   "version": "1.0.0",
+   "file": "theme-bmw.zip",
+   "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/theme-bmw.zip",
+   "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/theme-bmw.webp"
+  },
+  {
    "id": "theme-dino",
    "kind": "theme",
    "name": "Pink Dino",
@@ -570,6 +620,16 @@
    "file": "theme-violet.zip",
    "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/theme-violet.zip",
    "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/theme-violet.webp"
+  },
+  {
+   "id": "viz-bmw",
+   "kind": "viz",
+   "name": "BMW",
+   "desc": "Styl wizualizera — plik JS z funkcją drawViz_<id>.",
+   "version": "1.0.0",
+   "file": "viz-bmw.zip",
+   "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/viz-bmw.zip",
+   "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/viz-bmw.webp"
   },
   {
    "id": "viz-dino",
@@ -700,6 +760,16 @@
    "file": "wtheme-aurora.zip",
    "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/wtheme-aurora.zip",
    "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/wtheme-aurora.webp"
+  },
+  {
+   "id": "wtheme-bmw",
+   "kind": "wtheme",
+   "name": "BMW",
+   "desc": "Motyw widgetu Now Playing dla OBS — CSS z data-theme.",
+   "version": "1.0.0",
+   "file": "wtheme-bmw.zip",
+   "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/wtheme-bmw.zip",
+   "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/wtheme-bmw.webp"
   },
   {
    "id": "wtheme-borealis",
