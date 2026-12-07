@@ -326,7 +326,7 @@
    "kind": "theme",
    "name": "Emerald",
    "desc": "Pełna paleta kolorów interfejsu — JSON z polami colors/vars.",
-   "version": "2.0.0",
+   "version": "2.1.0",
    "file": "theme-emerald.zip",
    "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/theme-emerald.zip",
    "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/theme-emerald.webp"
@@ -346,7 +346,7 @@
    "kind": "theme",
    "name": "Mono",
    "desc": "Pełna paleta kolorów interfejsu — JSON z polami colors/vars.",
-   "version": "2.0.0",
+   "version": "2.1.0",
    "file": "theme-mono.zip",
    "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/theme-mono.zip",
    "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/theme-mono.webp"
@@ -356,7 +356,7 @@
    "kind": "theme",
    "name": "Rose",
    "desc": "Pełna paleta kolorów interfejsu — JSON z polami colors/vars.",
-   "version": "2.0.0",
+   "version": "2.1.0",
    "file": "theme-rose.zip",
    "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/theme-rose.zip",
    "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/theme-rose.webp"
@@ -366,7 +366,7 @@
    "kind": "theme",
    "name": "Sunset",
    "desc": "Pełna paleta kolorów interfejsu — JSON z polami colors/vars.",
-   "version": "2.0.0",
+   "version": "2.1.0",
    "file": "theme-sunset.zip",
    "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/theme-sunset.zip",
    "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/theme-sunset.webp"
@@ -376,7 +376,7 @@
    "kind": "theme",
    "name": "Violet",
    "desc": "Pełna paleta kolorów interfejsu — JSON z polami colors/vars.",
-   "version": "2.0.0",
+   "version": "2.1.0",
    "file": "theme-violet.zip",
    "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/theme-violet.zip",
    "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/theme-violet.webp"
