@@ -38,7 +38,8 @@
       "desc": "Animacja tła — plik JS z funkcją drawMod_<id>.",
       "version": "1.0.0",
       "file": "anim-matrix.zip",
-      "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/anim-matrix.zip"
+      "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/anim-matrix.zip",
+      "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/anim-matrix.webp"
     },
     {
       "id": "anim-orbit",
@@ -47,7 +48,8 @@
       "desc": "Animacja tła — plik JS z funkcją drawMod_<id>.",
       "version": "2.0.0",
       "file": "anim-orbit.zip",
-      "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/anim-orbit.zip"
+      "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/anim-orbit.zip",
+      "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/anim-orbit.webp"
     },
     {
       "id": "anim-rain",
@@ -56,7 +58,8 @@
       "desc": "Animacja tła — plik JS z funkcją drawMod_<id>.",
       "version": "1.0.0",
       "file": "anim-rain.zip",
-      "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/anim-rain.zip"
+      "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/anim-rain.zip",
+      "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/anim-rain.webp"
     },
     {
       "id": "anim-stars",
@@ -65,7 +68,8 @@
       "desc": "Animacja tła — plik JS z funkcją drawMod_<id>.",
       "version": "1.0.0",
       "file": "anim-stars.zip",
-      "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/anim-stars.zip"
+      "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/anim-stars.zip",
+      "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/anim-stars.webp"
     },
     {
       "id": "anim-wave",
@@ -74,7 +78,8 @@
       "desc": "Animacja tła — plik JS z funkcją drawMod_<id>.",
       "version": "1.0.0",
       "file": "anim-wave.zip",
-      "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/anim-wave.zip"
+      "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/anim-wave.zip",
+      "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/anim-wave.webp"
     },
     {
       "id": "ctheme-emerald",
@@ -83,7 +88,8 @@
       "desc": "Kolor akcentu całego interfejsu — JSON z polami accent/accent2.",
       "version": "1.0.0",
       "file": "ctheme-emerald.zip",
-      "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/ctheme-emerald.zip"
+      "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/ctheme-emerald.zip",
+      "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/ctheme-emerald.webp"
     },
     {
       "id": "ctheme-mono",
@@ -92,7 +98,8 @@
       "desc": "Kolor akcentu całego interfejsu — JSON z polami accent/accent2.",
       "version": "1.0.0",
       "file": "ctheme-mono.zip",
-      "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/ctheme-mono.zip"
+      "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/ctheme-mono.zip",
+      "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/ctheme-mono.webp"
     },
     {
       "id": "ctheme-rose",
@@ -101,7 +108,8 @@
       "desc": "Kolor akcentu całego interfejsu — JSON z polami accent/accent2.",
       "version": "1.0.0",
       "file": "ctheme-rose.zip",
-      "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/ctheme-rose.zip"
+      "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/ctheme-rose.zip",
+      "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/ctheme-rose.webp"
     },
     {
       "id": "ctheme-sunset",
@@ -110,7 +118,8 @@
       "desc": "Kolor akcentu całego interfejsu — JSON z polami accent/accent2.",
       "version": "1.0.0",
       "file": "ctheme-sunset.zip",
-      "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/ctheme-sunset.zip"
+      "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/ctheme-sunset.zip",
+      "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/ctheme-sunset.webp"
     },
     {
       "id": "ctheme-violet",
@@ -119,7 +128,8 @@
       "desc": "Kolor akcentu całego interfejsu — JSON z polami accent/accent2.",
       "version": "1.0.0",
       "file": "ctheme-violet.zip",
-      "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/ctheme-violet.zip"
+      "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/ctheme-violet.zip",
+      "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/ctheme-violet.webp"
     },
     {
       "id": "ptheme-compact",
@@ -128,7 +138,8 @@
       "desc": "Własny układ dolnego paska odtwarzacza — czysty CSS (mods/pthemes).",
       "version": "1.0.0",
       "file": "ptheme-compact.zip",
-      "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/ptheme-compact.zip"
+      "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/ptheme-compact.zip",
+      "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/ptheme-compact.webp"
     },
     {
       "id": "ptheme-mono",
@@ -137,7 +148,8 @@
       "desc": "Własny układ dolnego paska odtwarzacza — czysty CSS (mods/pthemes).",
       "version": "1.0.0",
       "file": "ptheme-mono.zip",
-      "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/ptheme-mono.zip"
+      "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/ptheme-mono.zip",
+      "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/ptheme-mono.webp"
     },
     {
       "id": "ptheme-split",
@@ -146,7 +158,8 @@
       "desc": "Własny układ dolnego paska odtwarzacza — czysty CSS (mods/pthemes).",
       "version": "1.0.0",
       "file": "ptheme-split.zip",
-      "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/ptheme-split.zip"
+      "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/ptheme-split.zip",
+      "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/ptheme-split.webp"
     },
     {
       "id": "ptheme-sunset",
@@ -155,7 +168,8 @@
       "desc": "Własny układ dolnego paska odtwarzacza — czysty CSS (mods/pthemes).",
       "version": "1.0.0",
       "file": "ptheme-sunset.zip",
-      "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/ptheme-sunset.zip"
+      "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/ptheme-sunset.zip",
+      "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/ptheme-sunset.webp"
     },
     {
       "id": "qtheme-compact",
