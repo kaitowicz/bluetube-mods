@@ -8,7 +8,8 @@
       "desc": "Paleta kolorów animowanego tła (blobs/dust/stars/viz).",
       "version": "2.0.0",
       "file": "btheme-arctic.zip",
-      "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/btheme-arctic.zip"
+      "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/btheme-arctic.zip",
+      "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/btheme-arctic.webp"
     },
     {
       "id": "btheme-candy",
@@ -17,7 +18,8 @@
       "desc": "Paleta kolorów animowanego tła (blobs/dust/stars/viz).",
       "version": "2.0.0",
       "file": "btheme-candy.zip",
-      "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/btheme-candy.zip"
+      "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/btheme-candy.zip",
+      "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/btheme-candy.webp"
     },
     {
       "id": "btheme-forest",
@@ -26,7 +28,8 @@
       "desc": "Paleta kolorów animowanego tła (blobs/dust/stars/viz).",
       "version": "2.0.0",
       "file": "btheme-forest.zip",
-      "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/btheme-forest.zip"
+      "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/btheme-forest.zip",
+      "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/btheme-forest.webp"
     },
     {
       "id": "btheme-gold",
@@ -35,7 +38,8 @@
       "desc": "Paleta kolorów animowanego tła (blobs/dust/stars/viz).",
       "version": "2.0.0",
       "file": "btheme-gold.zip",
-      "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/btheme-gold.zip"
+      "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/btheme-gold.zip",
+      "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/btheme-gold.webp"
     },
     {
       "id": "btheme-lava",
@@ -44,7 +48,8 @@
       "desc": "Paleta kolorów animowanego tła (blobs/dust/stars/viz).",
       "version": "2.0.0",
       "file": "btheme-lava.zip",
-      "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/btheme-lava.zip"
+      "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/btheme-lava.zip",
+      "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/btheme-lava.webp"
     },
     {
       "id": "btheme-mono",
@@ -53,7 +58,8 @@
       "desc": "Paleta kolorów animowanego tła (blobs/dust/stars/viz).",
       "version": "2.0.0",
       "file": "btheme-mono.zip",
-      "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/btheme-mono.zip"
+      "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/btheme-mono.zip",
+      "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/btheme-mono.webp"
     },
     {
       "id": "btheme-nebula",
@@ -62,7 +68,8 @@
       "desc": "Paleta kolorów animowanego tła (blobs/dust/stars/viz).",
       "version": "2.0.0",
       "file": "btheme-nebula.zip",
-      "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/btheme-nebula.zip"
+      "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/btheme-nebula.zip",
+      "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/btheme-nebula.webp"
     },
     {
       "id": "btheme-neon",
@@ -71,7 +78,8 @@
       "desc": "Paleta kolorów animowanego tła (blobs/dust/stars/viz).",
       "version": "2.0.0",
       "file": "btheme-neon.zip",
-      "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/btheme-neon.zip"
+      "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/btheme-neon.zip",
+      "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/btheme-neon.webp"
     },
     {
       "id": "btheme-sunset",
@@ -80,7 +88,8 @@
       "desc": "Paleta kolorów animowanego tła (blobs/dust/stars/viz).",
       "version": "2.0.0",
       "file": "btheme-sunset.zip",
-      "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/btheme-sunset.zip"
+      "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/btheme-sunset.zip",
+      "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/btheme-sunset.webp"
     },
     {
       "id": "btheme-vaporwave",
@@ -89,7 +98,8 @@
       "desc": "Paleta kolorów animowanego tła (blobs/dust/stars/viz).",
       "version": "2.0.0",
       "file": "btheme-vaporwave.zip",
-      "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/btheme-vaporwave.zip"
+      "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/btheme-vaporwave.zip",
+      "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/btheme-vaporwave.webp"
     },
     {
       "id": "theme-emerald",
@@ -228,7 +238,8 @@
       "desc": "Styl wizualizera — plik JS z funkcją drawViz_<id>.",
       "version": "1.0.0",
       "file": "viz-dots.zip",
-      "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/viz-dots.zip"
+      "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/viz-dots.zip",
+      "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/viz-dots.webp"
     },
     {
       "id": "viz-eq",
@@ -237,7 +248,8 @@
       "desc": "Styl wizualizera — plik JS z funkcją drawViz_<id>.",
       "version": "1.0.1",
       "file": "viz-eq.zip",
-      "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/viz-eq.zip"
+      "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/viz-eq.zip",
+      "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/viz-eq.webp"
     },
     {
       "id": "viz-mirror",
@@ -246,7 +258,8 @@
       "desc": "Styl wizualizera — plik JS z funkcją drawViz_<id>.",
       "version": "1.0.0",
       "file": "viz-mirror.zip",
-      "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/viz-mirror.zip"
+      "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/viz-mirror.zip",
+      "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/viz-mirror.webp"
     },
     {
       "id": "viz-radial",
@@ -255,7 +268,8 @@
       "desc": "Styl wizualizera — plik JS z funkcją drawViz_<id>.",
       "version": "1.0.0",
       "file": "viz-radial.zip",
-      "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/viz-radial.zip"
+      "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/viz-radial.zip",
+      "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/viz-radial.webp"
     },
     {
       "id": "viz-reflect",
@@ -264,7 +278,8 @@
       "desc": "Styl wizualizera — plik JS z funkcją drawViz_<id>.",
       "version": "1.0.0",
       "file": "viz-reflect.zip",
-      "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/viz-reflect.zip"
+      "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/viz-reflect.zip",
+      "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/viz-reflect.webp"
     },
     {
       "id": "viz-segments",
@@ -273,7 +288,8 @@
       "desc": "Styl wizualizera — plik JS z funkcją drawViz_<id>.",
       "version": "1.0.0",
       "file": "viz-segments.zip",
-      "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/viz-segments.zip"
+      "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/viz-segments.zip",
+      "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/viz-segments.webp"
     },
     {
       "id": "viz-wave",
@@ -282,7 +298,8 @@
       "desc": "Styl wizualizera — plik JS z funkcją drawViz_<id>.",
       "version": "1.0.0",
       "file": "viz-wave.zip",
-      "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/viz-wave.zip"
+      "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/viz-wave.zip",
+      "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/viz-wave.webp"
     },
     {
       "id": "wtheme-aurora",
@@ -291,7 +308,8 @@
       "desc": "Motyw widgetu Now Playing dla OBS — CSS z data-theme.",
       "version": "1.0.0",
       "file": "wtheme-aurora.zip",
-      "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/wtheme-aurora.zip"
+      "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/wtheme-aurora.zip",
+      "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/wtheme-aurora.webp"
     },
     {
       "id": "wtheme-glass",
@@ -300,7 +318,8 @@
       "desc": "Motyw widgetu Now Playing dla OBS — CSS z data-theme.",
       "version": "1.0.0",
       "file": "wtheme-glass.zip",
-      "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/wtheme-glass.zip"
+      "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/wtheme-glass.zip",
+      "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/wtheme-glass.webp"
     },
     {
       "id": "wtheme-liquid",
@@ -309,7 +328,8 @@
       "desc": "Motyw widgetu Now Playing dla OBS — CSS z data-theme.",
       "version": "1.0.0",
       "file": "wtheme-liquid.zip",
-      "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/wtheme-liquid.zip"
+      "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/wtheme-liquid.zip",
+      "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/wtheme-liquid.webp"
     },
     {
       "id": "wtheme-neon",
@@ -318,7 +338,8 @@
       "desc": "Motyw widgetu Now Playing dla OBS — CSS z data-theme.",
       "version": "1.0.0",
       "file": "wtheme-neon.zip",
-      "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/wtheme-neon.zip"
+      "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/wtheme-neon.zip",
+      "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/wtheme-neon.webp"
     },
     {
       "id": "wtheme-paper",
@@ -327,7 +348,8 @@
       "desc": "Motyw widgetu Now Playing dla OBS — CSS z data-theme.",
       "version": "1.0.1",
       "file": "wtheme-paper.zip",
-      "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/wtheme-paper.zip"
+      "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/wtheme-paper.zip",
+      "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/wtheme-paper.webp"
     },
     {
       "id": "qtheme-compact",
@@ -336,7 +358,8 @@
       "desc": "Własny wygląd panelu kolejki — czysty CSS (mods/qthemes).",
       "version": "1.0.0",
       "file": "qtheme-compact.zip",
-      "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/qtheme-compact.zip"
+      "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/qtheme-compact.zip",
+      "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/qtheme-compact.webp"
     },
     {
       "id": "qtheme-neon",
@@ -345,7 +368,8 @@
       "desc": "Własny wygląd panelu kolejki — czysty CSS (mods/qthemes).",
       "version": "1.0.0",
       "file": "qtheme-neon.zip",
-      "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/qtheme-neon.zip"
+      "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/qtheme-neon.zip",
+      "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/qtheme-neon.webp"
     },
     {
       "id": "qtheme-tiles",
@@ -354,7 +378,8 @@
       "desc": "Własny wygląd panelu kolejki — czysty CSS (mods/qthemes).",
       "version": "1.0.0",
       "file": "qtheme-tiles.zip",
-      "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/qtheme-tiles.zip"
+      "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/qtheme-tiles.zip",
+      "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/qtheme-tiles.webp"
     },
     {
       "id": "qtheme-wide",
@@ -363,7 +388,8 @@
       "desc": "Własny wygląd panelu kolejki — czysty CSS (mods/qthemes).",
       "version": "1.0.0",
       "file": "qtheme-wide.zip",
-      "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/qtheme-wide.zip"
+      "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/qtheme-wide.zip",
+      "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/qtheme-wide.webp"
     },
     {
       "id": "ptheme-compact",
