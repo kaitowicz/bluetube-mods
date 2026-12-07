@@ -22,6 +22,26 @@
    "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/anim-borealis.webp"
   },
   {
+   "id": "anim-dino",
+   "kind": "anim",
+   "name": "Pink Dino",
+   "desc": "Animacja tła — plik JS z funkcją drawMod_<id>.",
+   "version": "1.0.0",
+   "file": "anim-dino.zip",
+   "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/anim-dino.zip",
+   "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/anim-dino.webp"
+  },
+  {
+   "id": "anim-dracula",
+   "kind": "anim",
+   "name": "Dracula",
+   "desc": "Animacja tła — plik JS z funkcją drawMod_<id>.",
+   "version": "1.0.0",
+   "file": "anim-dracula.zip",
+   "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/anim-dracula.zip",
+   "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/anim-dracula.webp"
+  },
+  {
    "id": "anim-ember",
    "kind": "anim",
    "name": "Ember",
@@ -82,6 +102,16 @@
    "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/anim-stars.webp"
   },
   {
+   "id": "anim-synthwave",
+   "kind": "anim",
+   "name": "Synthwave",
+   "desc": "Animacja tła — plik JS z funkcją drawMod_<id>.",
+   "version": "1.0.0",
+   "file": "anim-synthwave.zip",
+   "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/anim-synthwave.zip",
+   "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/anim-synthwave.webp"
+  },
+  {
    "id": "anim-wave",
    "kind": "anim",
    "name": "Wave",
@@ -110,6 +140,26 @@
    "file": "btheme-candy.zip",
    "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/btheme-candy.zip",
    "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/btheme-candy.webp"
+  },
+  {
+   "id": "btheme-dino",
+   "kind": "btheme",
+   "name": "Pink Dino",
+   "desc": "Paleta kolorów animowanego tła (blobs/dust/stars/viz).",
+   "version": "1.0.0",
+   "file": "btheme-dino.zip",
+   "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/btheme-dino.zip",
+   "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/btheme-dino.webp"
+  },
+  {
+   "id": "btheme-dracula",
+   "kind": "btheme",
+   "name": "Dracula",
+   "desc": "Paleta kolorów animowanego tła (blobs/dust/stars/viz).",
+   "version": "1.0.0",
+   "file": "btheme-dracula.zip",
+   "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/btheme-dracula.zip",
+   "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/btheme-dracula.webp"
   },
   {
    "id": "btheme-forest",
@@ -152,6 +202,16 @@
    "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/btheme-lava.webp"
   },
   {
+   "id": "btheme-matrix",
+   "kind": "btheme",
+   "name": "Matrix",
+   "desc": "Paleta kolorów animowanego tła (blobs/dust/stars/viz).",
+   "version": "1.0.0",
+   "file": "btheme-matrix.zip",
+   "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/btheme-matrix.zip",
+   "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/btheme-matrix.webp"
+  },
+  {
    "id": "btheme-mono",
    "kind": "btheme",
    "name": "Mono",
@@ -192,6 +252,16 @@
    "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/btheme-sunset.webp"
   },
   {
+   "id": "btheme-synthwave",
+   "kind": "btheme",
+   "name": "Synthwave",
+   "desc": "Paleta kolorów animowanego tła (blobs/dust/stars/viz).",
+   "version": "1.0.0",
+   "file": "btheme-synthwave.zip",
+   "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/btheme-synthwave.zip",
+   "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/btheme-synthwave.webp"
+  },
+  {
    "id": "btheme-vaporwave",
    "kind": "btheme",
    "name": "Vaporwave",
@@ -222,6 +292,26 @@
    "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/ptheme-compact.webp"
   },
   {
+   "id": "ptheme-dino",
+   "kind": "ptheme",
+   "name": "Pink Dino",
+   "desc": "Własny układ dolnego paska odtwarzacza — czysty CSS (mods/pthemes).",
+   "version": "1.0.0",
+   "file": "ptheme-dino.zip",
+   "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/ptheme-dino.zip",
+   "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/ptheme-dino.webp"
+  },
+  {
+   "id": "ptheme-dracula",
+   "kind": "ptheme",
+   "name": "Dracula",
+   "desc": "Własny układ dolnego paska odtwarzacza — czysty CSS (mods/pthemes).",
+   "version": "1.0.0",
+   "file": "ptheme-dracula.zip",
+   "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/ptheme-dracula.zip",
+   "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/ptheme-dracula.webp"
+  },
+  {
    "id": "ptheme-glacier",
    "kind": "ptheme",
    "name": "Glacier",
@@ -230,6 +320,16 @@
    "file": "ptheme-glacier.zip",
    "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/ptheme-glacier.zip",
    "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/ptheme-glacier.webp"
+  },
+  {
+   "id": "ptheme-matrix",
+   "kind": "ptheme",
+   "name": "Matrix",
+   "desc": "Własny układ dolnego paska odtwarzacza — czysty CSS (mods/pthemes).",
+   "version": "1.0.0",
+   "file": "ptheme-matrix.zip",
+   "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/ptheme-matrix.zip",
+   "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/ptheme-matrix.webp"
   },
   {
    "id": "ptheme-mono",
@@ -262,6 +362,16 @@
    "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/ptheme-sunset.webp"
   },
   {
+   "id": "ptheme-synthwave",
+   "kind": "ptheme",
+   "name": "Synthwave",
+   "desc": "Własny układ dolnego paska odtwarzacza — czysty CSS (mods/pthemes).",
+   "version": "1.0.0",
+   "file": "ptheme-synthwave.zip",
+   "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/ptheme-synthwave.zip",
+   "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/ptheme-synthwave.webp"
+  },
+  {
    "id": "qtheme-compact",
    "kind": "qtheme",
    "name": "Compact",
@@ -272,6 +382,26 @@
    "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/qtheme-compact.webp"
   },
   {
+   "id": "qtheme-dino",
+   "kind": "qtheme",
+   "name": "Pink Dino",
+   "desc": "Własny wygląd panelu kolejki — czysty CSS (mods/qthemes).",
+   "version": "1.0.0",
+   "file": "qtheme-dino.zip",
+   "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/qtheme-dino.zip",
+   "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/qtheme-dino.webp"
+  },
+  {
+   "id": "qtheme-dracula",
+   "kind": "qtheme",
+   "name": "Dracula",
+   "desc": "Własny wygląd panelu kolejki — czysty CSS (mods/qthemes).",
+   "version": "1.0.0",
+   "file": "qtheme-dracula.zip",
+   "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/qtheme-dracula.zip",
+   "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/qtheme-dracula.webp"
+  },
+  {
    "id": "qtheme-glacier",
    "kind": "qtheme",
    "name": "Glacier",
@@ -280,6 +410,16 @@
    "file": "qtheme-glacier.zip",
    "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/qtheme-glacier.zip",
    "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/qtheme-glacier.webp"
+  },
+  {
+   "id": "qtheme-matrix",
+   "kind": "qtheme",
+   "name": "Matrix",
+   "desc": "Własny wygląd panelu kolejki — czysty CSS (mods/qthemes).",
+   "version": "1.0.0",
+   "file": "qtheme-matrix.zip",
+   "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/qtheme-matrix.zip",
+   "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/qtheme-matrix.webp"
   },
   {
    "id": "qtheme-mono",
@@ -302,6 +442,16 @@
    "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/qtheme-neon.webp"
   },
   {
+   "id": "qtheme-synthwave",
+   "kind": "qtheme",
+   "name": "Synthwave",
+   "desc": "Własny wygląd panelu kolejki — czysty CSS (mods/qthemes).",
+   "version": "1.0.0",
+   "file": "qtheme-synthwave.zip",
+   "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/qtheme-synthwave.zip",
+   "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/qtheme-synthwave.webp"
+  },
+  {
    "id": "qtheme-tiles",
    "kind": "qtheme",
    "name": "Tiles",
@@ -322,6 +472,26 @@
    "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/qtheme-wide.webp"
   },
   {
+   "id": "theme-dino",
+   "kind": "theme",
+   "name": "Pink Dino",
+   "desc": "Pełna paleta kolorów interfejsu — JSON z polami colors/vars.",
+   "version": "1.0.0",
+   "file": "theme-dino.zip",
+   "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/theme-dino.zip",
+   "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/theme-dino.webp"
+  },
+  {
+   "id": "theme-dracula",
+   "kind": "theme",
+   "name": "Dracula",
+   "desc": "Pełna paleta kolorów interfejsu — JSON z polami colors/vars.",
+   "version": "1.0.0",
+   "file": "theme-dracula.zip",
+   "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/theme-dracula.zip",
+   "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/theme-dracula.webp"
+  },
+  {
    "id": "theme-emerald",
    "kind": "theme",
    "name": "Emerald",
@@ -340,6 +510,16 @@
    "file": "theme-frost.zip",
    "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/theme-frost.zip",
    "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/theme-frost.webp"
+  },
+  {
+   "id": "theme-matrix",
+   "kind": "theme",
+   "name": "Matrix",
+   "desc": "Pełna paleta kolorów interfejsu — JSON z polami colors/vars.",
+   "version": "1.0.0",
+   "file": "theme-matrix.zip",
+   "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/theme-matrix.zip",
+   "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/theme-matrix.webp"
   },
   {
    "id": "theme-mono",
@@ -372,6 +552,16 @@
    "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/theme-sunset.webp"
   },
   {
+   "id": "theme-synthwave",
+   "kind": "theme",
+   "name": "Synthwave",
+   "desc": "Pełna paleta kolorów interfejsu — JSON z polami colors/vars.",
+   "version": "1.0.0",
+   "file": "theme-synthwave.zip",
+   "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/theme-synthwave.zip",
+   "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/theme-synthwave.webp"
+  },
+  {
    "id": "theme-violet",
    "kind": "theme",
    "name": "Violet",
@@ -380,6 +570,16 @@
    "file": "theme-violet.zip",
    "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/theme-violet.zip",
    "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/theme-violet.webp"
+  },
+  {
+   "id": "viz-dino",
+   "kind": "viz",
+   "name": "Pink Dino",
+   "desc": "Styl wizualizera — plik JS z funkcją drawViz_<id>.",
+   "version": "1.0.0",
+   "file": "viz-dino.zip",
+   "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/viz-dino.zip",
+   "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/viz-dino.webp"
   },
   {
    "id": "viz-dots",
@@ -392,6 +592,16 @@
    "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/viz-dots.webp"
   },
   {
+   "id": "viz-dracula",
+   "kind": "viz",
+   "name": "Dracula",
+   "desc": "Styl wizualizera — plik JS z funkcją drawViz_<id>.",
+   "version": "1.0.0",
+   "file": "viz-dracula.zip",
+   "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/viz-dracula.zip",
+   "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/viz-dracula.webp"
+  },
+  {
    "id": "viz-eq",
    "kind": "viz",
    "name": "Eq",
@@ -400,6 +610,16 @@
    "file": "viz-eq.zip",
    "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/viz-eq.zip",
    "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/viz-eq.webp"
+  },
+  {
+   "id": "viz-matrix",
+   "kind": "viz",
+   "name": "Matrix",
+   "desc": "Styl wizualizera — plik JS z funkcją drawViz_<id>.",
+   "version": "1.0.0",
+   "file": "viz-matrix.zip",
+   "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/viz-matrix.zip",
+   "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/viz-matrix.webp"
   },
   {
    "id": "viz-mirror",
@@ -452,6 +672,16 @@
    "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/viz-segments.webp"
   },
   {
+   "id": "viz-synthwave",
+   "kind": "viz",
+   "name": "Synthwave",
+   "desc": "Styl wizualizera — plik JS z funkcją drawViz_<id>.",
+   "version": "1.0.0",
+   "file": "viz-synthwave.zip",
+   "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/viz-synthwave.zip",
+   "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/viz-synthwave.webp"
+  },
+  {
    "id": "viz-wave",
    "kind": "viz",
    "name": "Wave",
@@ -482,6 +712,26 @@
    "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/wtheme-borealis.webp"
   },
   {
+   "id": "wtheme-dino",
+   "kind": "wtheme",
+   "name": "Pink Dino",
+   "desc": "Motyw widgetu Now Playing dla OBS — CSS z data-theme.",
+   "version": "1.0.0",
+   "file": "wtheme-dino.zip",
+   "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/wtheme-dino.zip",
+   "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/wtheme-dino.webp"
+  },
+  {
+   "id": "wtheme-dracula",
+   "kind": "wtheme",
+   "name": "Dracula",
+   "desc": "Motyw widgetu Now Playing dla OBS — CSS z data-theme.",
+   "version": "1.0.0",
+   "file": "wtheme-dracula.zip",
+   "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/wtheme-dracula.zip",
+   "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/wtheme-dracula.webp"
+  },
+  {
    "id": "wtheme-glass",
    "kind": "wtheme",
    "name": "Glass",
@@ -502,6 +752,16 @@
    "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/wtheme-liquid.webp"
   },
   {
+   "id": "wtheme-matrix",
+   "kind": "wtheme",
+   "name": "Matrix",
+   "desc": "Motyw widgetu Now Playing dla OBS — CSS z data-theme.",
+   "version": "1.0.0",
+   "file": "wtheme-matrix.zip",
+   "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/wtheme-matrix.zip",
+   "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/wtheme-matrix.webp"
+  },
+  {
    "id": "wtheme-neon",
    "kind": "wtheme",
    "name": "Neon",
@@ -520,6 +780,16 @@
    "file": "wtheme-paper.zip",
    "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/wtheme-paper.zip",
    "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/wtheme-paper.webp"
+  },
+  {
+   "id": "wtheme-synthwave",
+   "kind": "wtheme",
+   "name": "Synthwave",
+   "desc": "Motyw widgetu Now Playing dla OBS — CSS z data-theme.",
+   "version": "1.0.0",
+   "file": "wtheme-synthwave.zip",
+   "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/wtheme-synthwave.zip",
+   "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/wtheme-synthwave.webp"
   }
  ]
 }
