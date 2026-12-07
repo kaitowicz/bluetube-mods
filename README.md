@@ -11,13 +11,13 @@ Oficjalny modhub dla **[bluetube music](https://github.com/kaitowicz/bluetube)**
 
 | Prefiks | Kind | Co zmienia |
 |---|---|---|
-| `theme-` | theme | paleta animowanego tła |
+| `btheme-` | btheme | paleta animowanego tła (blobs/dust/stars/viz) |
+| `theme-` | theme | pełna paleta UI (JSON: colors/vars) |
 | `anim-` | anim | animacja tła (JS) |
 | `viz-` | viz | styl wizualizera (JS) |
 | `wtheme-` | wtheme | motyw widgetu Now Playing dla OBS |
 | `qtheme-` | qtheme | wygląd panelu kolejki (CSS) |
 | `ptheme-` | ptheme | układ paska odtwarzacza (CSS) |
-| `ctheme-` | ctheme | kolor akcentu UI (JSON: accent/accent2) |
 | `lang-` | lang | paczka językowa (JSON: strings) |
 
 ## Dodawanie moda
