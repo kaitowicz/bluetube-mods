@@ -440,6 +440,16 @@
       "file": "lang-fr.zip",
       "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/lang-fr.zip",
       "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/lang-fr.webp"
+    },
+    {
+      "id": "qtheme-mono",
+      "kind": "qtheme",
+      "name": "Mono",
+      "desc": "Monochromatyczny styl kolejki — płaskie ciemne tło, ostre rogi, odwrócona selekcja.",
+      "version": "1.0.0",
+      "file": "qtheme-mono.zip",
+      "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/qtheme-mono.zip",
+      "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/qtheme-mono.webp"
     }
   ]
 }
