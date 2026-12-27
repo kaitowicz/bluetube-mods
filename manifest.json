@@ -312,6 +312,36 @@
    "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/otheme-aurora.webp"
   },
   {
+   "id": "otheme-crimson",
+   "kind": "otheme",
+   "name": "Crimson",
+   "desc": "Motyw nakładki w grach — krwista czerwień i ślady pazurów (CSS).",
+   "version": "1.0.0",
+   "file": "otheme-crimson.zip",
+   "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/otheme-crimson.zip",
+   "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/otheme-crimson.webp"
+  },
+  {
+   "id": "otheme-ember",
+   "kind": "otheme",
+   "name": "Ember",
+   "desc": "Motyw nakładki w grach — żar, iskry i pomarańczowy blask (CSS).",
+   "version": "1.0.0",
+   "file": "otheme-ember.zip",
+   "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/otheme-ember.zip",
+   "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/otheme-ember.webp"
+  },
+  {
+   "id": "otheme-frost",
+   "kind": "otheme",
+   "name": "Frost",
+   "desc": "Motyw nakładki w grach — lodowe szkło ze śnieżynką (CSS).",
+   "version": "1.0.0",
+   "file": "otheme-frost.zip",
+   "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/otheme-frost.zip",
+   "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/otheme-frost.webp"
+  },
+  {
    "id": "otheme-glass",
    "kind": "otheme",
    "name": "Glass",
@@ -320,6 +350,26 @@
    "file": "otheme-glass.zip",
    "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/otheme-glass.zip",
    "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/otheme-glass.webp"
+  },
+  {
+   "id": "otheme-gold",
+   "kind": "otheme",
+   "name": "Gold",
+   "desc": "Motyw nakładki w grach — czerń i złoto z ornamentem (CSS).",
+   "version": "1.0.0",
+   "file": "otheme-gold.zip",
+   "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/otheme-gold.zip",
+   "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/otheme-gold.webp"
+  },
+  {
+   "id": "otheme-holo",
+   "kind": "otheme",
+   "name": "Holo",
+   "desc": "Motyw nakładki w grach — holograficzna folia i tęczowa ramka (CSS).",
+   "version": "1.0.0",
+   "file": "otheme-holo.zip",
+   "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/otheme-holo.zip",
+   "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/otheme-holo.webp"
   },
   {
    "id": "otheme-mono",
@@ -340,6 +390,36 @@
    "file": "otheme-neon.zip",
    "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/otheme-neon.zip",
    "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/otheme-neon.webp"
+  },
+  {
+   "id": "otheme-pixel",
+   "kind": "otheme",
+   "name": "Pixel",
+   "desc": "Motyw nakładki w grach — retro 8-bit w zielonym terminalu (CSS).",
+   "version": "1.0.0",
+   "file": "otheme-pixel.zip",
+   "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/otheme-pixel.zip",
+   "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/otheme-pixel.webp"
+  },
+  {
+   "id": "otheme-sakura",
+   "kind": "otheme",
+   "name": "Sakura",
+   "desc": "Motyw nakładki w grach — jasny róż z płatkiem wiśni (CSS).",
+   "version": "1.0.0",
+   "file": "otheme-sakura.zip",
+   "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/otheme-sakura.zip",
+   "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/otheme-sakura.webp"
+  },
+  {
+   "id": "otheme-sunset",
+   "kind": "otheme",
+   "name": "Sunset",
+   "desc": "Motyw nakładki w grach — ciepły zachód słońca nad horyzontem (CSS).",
+   "version": "1.0.0",
+   "file": "otheme-sunset.zip",
+   "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/otheme-sunset.zip",
+   "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/otheme-sunset.webp"
   },
   {
    "id": "otheme-synthwave",
