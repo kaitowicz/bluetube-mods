@@ -302,6 +302,56 @@
    "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/lang-fr.webp"
   },
   {
+   "id": "otheme-aurora",
+   "kind": "otheme",
+   "name": "Aurora",
+   "desc": "Motyw nakładki w grach — okrągła okładka i neonowy pasek postępu (CSS).",
+   "version": "1.0.0",
+   "file": "otheme-aurora.zip",
+   "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/otheme-aurora.zip",
+   "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/otheme-aurora.webp"
+  },
+  {
+   "id": "otheme-glass",
+   "kind": "otheme",
+   "name": "Glass",
+   "desc": "Motyw nakładki w grach — jasne szkło z ciemnym tekstem (CSS).",
+   "version": "1.0.0",
+   "file": "otheme-glass.zip",
+   "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/otheme-glass.zip",
+   "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/otheme-glass.webp"
+  },
+  {
+   "id": "otheme-mono",
+   "kind": "otheme",
+   "name": "Mono",
+   "desc": "Motyw nakładki w grach — monochromatyczny, ostre kąty (CSS).",
+   "version": "1.0.0",
+   "file": "otheme-mono.zip",
+   "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/otheme-mono.zip",
+   "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/otheme-mono.webp"
+  },
+  {
+   "id": "otheme-neon",
+   "kind": "otheme",
+   "name": "Neon",
+   "desc": "Motyw nakładki w grach — różowo-cyjanowy neon z poświatą (CSS).",
+   "version": "1.0.0",
+   "file": "otheme-neon.zip",
+   "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/otheme-neon.zip",
+   "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/otheme-neon.webp"
+  },
+  {
+   "id": "otheme-synthwave",
+   "kind": "otheme",
+   "name": "Synthwave",
+   "desc": "Motyw nakładki w grach — fiolet, róż i pomarańcz w stylu retro (CSS).",
+   "version": "1.0.0",
+   "file": "otheme-synthwave.zip",
+   "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/otheme-synthwave.zip",
+   "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/otheme-synthwave.webp"
+  },
+  {
    "id": "ptheme-bmw",
    "kind": "ptheme",
    "name": "BMW",

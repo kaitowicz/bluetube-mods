@@ -18,6 +18,7 @@ Oficjalny modhub dla **[bluetube music](https://github.com/kaitowicz/bluetube)**
 | `wtheme-` | wtheme | motyw widgetu Now Playing dla OBS |
 | `qtheme-` | qtheme | wygląd panelu kolejki (CSS) |
 | `ptheme-` | ptheme | układ paska odtwarzacza (CSS) |
+| `otheme-` | otheme | wygląd nakładki w grach (CSS) |
 | `lang-` | lang | paczka językowa (JSON: strings) |
 
 ## Dodawanie moda
