@@ -32,6 +32,16 @@
    "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/anim-borealis.webp"
   },
   {
+   "id": "anim-crimson",
+   "kind": "anim",
+   "name": "Crimson",
+   "desc": "Animacja tła — czerwone smugi i ślady pazurów (Crimson).",
+   "version": "1.0.0",
+   "file": "anim-crimson.zip",
+   "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/anim-crimson.zip",
+   "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/anim-crimson.webp"
+  },
+  {
    "id": "anim-dino",
    "kind": "anim",
    "name": "Pink Dino",
@@ -62,6 +72,16 @@
    "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/anim-ember.webp"
   },
   {
+   "id": "anim-frost",
+   "kind": "anim",
+   "name": "Frost",
+   "desc": "Animacja tła — padający śnieg i lodowe smugi (Frost).",
+   "version": "1.0.0",
+   "file": "anim-frost.zip",
+   "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/anim-frost.zip",
+   "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/anim-frost.webp"
+  },
+  {
    "id": "anim-galaxy",
    "kind": "anim",
    "name": "Galaxy",
@@ -70,6 +90,26 @@
    "file": "anim-galaxy.zip",
    "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/anim-galaxy.zip",
    "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/anim-galaxy.webp"
+  },
+  {
+   "id": "anim-gold",
+   "kind": "anim",
+   "name": "Gold",
+   "desc": "Animacja tła — złote bliki i drobinki (Gold).",
+   "version": "1.0.0",
+   "file": "anim-gold.zip",
+   "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/anim-gold.zip",
+   "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/anim-gold.webp"
+  },
+  {
+   "id": "anim-holo",
+   "kind": "anim",
+   "name": "Holo",
+   "desc": "Animacja tła — falujące holograficzne wstęgi (Holo).",
+   "version": "1.0.0",
+   "file": "anim-holo.zip",
+   "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/anim-holo.zip",
+   "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/anim-holo.webp"
   },
   {
    "id": "anim-matrix",
@@ -92,6 +132,16 @@
    "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/anim-orbit.webp"
   },
   {
+   "id": "anim-pixel",
+   "kind": "anim",
+   "name": "Pixel",
+   "desc": "Animacja tła — pikselowa siatka i spadające znaki (Pixel).",
+   "version": "1.0.0",
+   "file": "anim-pixel.zip",
+   "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/anim-pixel.zip",
+   "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/anim-pixel.webp"
+  },
+  {
    "id": "anim-rain",
    "kind": "anim",
    "name": "Rain",
@@ -102,6 +152,16 @@
    "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/anim-rain.webp"
   },
   {
+   "id": "anim-sakura",
+   "kind": "anim",
+   "name": "Sakura",
+   "desc": "Animacja tła — opadające płatki wiśni (Sakura).",
+   "version": "1.0.0",
+   "file": "anim-sakura.zip",
+   "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/anim-sakura.zip",
+   "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/anim-sakura.webp"
+  },
+  {
    "id": "anim-stars",
    "kind": "anim",
    "name": "Stars",
@@ -110,6 +170,16 @@
    "file": "anim-stars.zip",
    "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/anim-stars.zip",
    "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/anim-stars.webp"
+  },
+  {
+   "id": "anim-sunset",
+   "kind": "anim",
+   "name": "Sunset",
+   "desc": "Animacja tła — zachód słońca nad falującym horyzontem (Sunset).",
+   "version": "1.0.0",
+   "file": "anim-sunset.zip",
+   "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/anim-sunset.zip",
+   "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/anim-sunset.webp"
   },
   {
    "id": "anim-synthwave",
@@ -162,6 +232,16 @@
    "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/btheme-candy.webp"
   },
   {
+   "id": "btheme-crimson",
+   "kind": "btheme",
+   "name": "Crimson",
+   "desc": "Paleta animowanego tła — krwista czerwień i ślady pazurów.",
+   "version": "1.0.0",
+   "file": "btheme-crimson.zip",
+   "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/btheme-crimson.zip",
+   "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/btheme-crimson.webp"
+  },
+  {
    "id": "btheme-dino",
    "kind": "btheme",
    "name": "Pink Dino",
@@ -182,6 +262,16 @@
    "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/btheme-dracula.webp"
   },
   {
+   "id": "btheme-ember",
+   "kind": "btheme",
+   "name": "Ember",
+   "desc": "Paleta animowanego tła — żar, iskry i pomarańczowy blask.",
+   "version": "1.0.0",
+   "file": "btheme-ember.zip",
+   "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/btheme-ember.zip",
+   "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/btheme-ember.webp"
+  },
+  {
    "id": "btheme-forest",
    "kind": "btheme",
    "name": "Forest",
@@ -190,6 +280,16 @@
    "file": "btheme-forest.zip",
    "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/btheme-forest.zip",
    "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/btheme-forest.webp"
+  },
+  {
+   "id": "btheme-frost",
+   "kind": "btheme",
+   "name": "Frost",
+   "desc": "Paleta animowanego tła — lodowe szkło, śnieżynki i kryształowa ramka.",
+   "version": "1.0.0",
+   "file": "btheme-frost.zip",
+   "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/btheme-frost.zip",
+   "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/btheme-frost.webp"
   },
   {
    "id": "btheme-glacier",
@@ -210,6 +310,16 @@
    "file": "btheme-gold.zip",
    "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/btheme-gold.zip",
    "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/btheme-gold.webp"
+  },
+  {
+   "id": "btheme-holo",
+   "kind": "btheme",
+   "name": "Holo",
+   "desc": "Paleta animowanego tła — holograficzna folia i tęczowa ramka.",
+   "version": "1.0.0",
+   "file": "btheme-holo.zip",
+   "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/btheme-holo.zip",
+   "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/btheme-holo.webp"
   },
   {
    "id": "btheme-lava",
@@ -262,6 +372,26 @@
    "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/btheme-neon.webp"
   },
   {
+   "id": "btheme-pixel",
+   "kind": "btheme",
+   "name": "Pixel",
+   "desc": "Paleta animowanego tła — retro 8-bit w zielonym terminalu.",
+   "version": "1.0.0",
+   "file": "btheme-pixel.zip",
+   "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/btheme-pixel.zip",
+   "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/btheme-pixel.webp"
+  },
+  {
+   "id": "btheme-sakura",
+   "kind": "btheme",
+   "name": "Sakura",
+   "desc": "Paleta animowanego tła — jasny róż, płatki wiśni i miękkie światło.",
+   "version": "1.0.0",
+   "file": "btheme-sakura.zip",
+   "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/btheme-sakura.zip",
+   "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/btheme-sakura.webp"
+  },
+  {
    "id": "btheme-sunset",
    "kind": "btheme",
    "name": "Sunset",
@@ -302,6 +432,16 @@
    "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/lang-fr.webp"
   },
   {
+   "id": "otheme-arctic",
+   "kind": "otheme",
+   "name": "Arctic",
+   "desc": "Motyw nakładki w grach — arktyczna biel i jasny błękit (CSS).",
+   "version": "1.0.0",
+   "file": "otheme-arctic.zip",
+   "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/otheme-arctic.zip",
+   "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/otheme-arctic.webp"
+  },
+  {
    "id": "otheme-aurora",
    "kind": "otheme",
    "name": "Aurora",
@@ -310,6 +450,36 @@
    "file": "otheme-aurora.zip",
    "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/otheme-aurora.zip",
    "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/otheme-aurora.webp"
+  },
+  {
+   "id": "otheme-bmw",
+   "kind": "otheme",
+   "name": "BMW",
+   "desc": "Motyw nakładki w grach — niebieska stal i sportowe pasy (CSS).",
+   "version": "1.0.0",
+   "file": "otheme-bmw.zip",
+   "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/otheme-bmw.zip",
+   "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/otheme-bmw.webp"
+  },
+  {
+   "id": "otheme-borealis",
+   "kind": "otheme",
+   "name": "Borealis",
+   "desc": "Motyw nakładki w grach — zorza: zieleń i turkus na nocnym niebie (CSS).",
+   "version": "1.0.0",
+   "file": "otheme-borealis.zip",
+   "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/otheme-borealis.zip",
+   "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/otheme-borealis.webp"
+  },
+  {
+   "id": "otheme-candy",
+   "kind": "otheme",
+   "name": "Candy",
+   "desc": "Motyw nakładki w grach — pastelowe cukierki: róż, fiolet i błękit (CSS).",
+   "version": "1.0.0",
+   "file": "otheme-candy.zip",
+   "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/otheme-candy.zip",
+   "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/otheme-candy.webp"
   },
   {
    "id": "otheme-crimson",
@@ -322,6 +492,26 @@
    "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/otheme-crimson.webp"
   },
   {
+   "id": "otheme-dino",
+   "kind": "otheme",
+   "name": "Pink Dino",
+   "desc": "Motyw nakładki w grach — różowy dino-świat: pastelowy blask i miękkie krawędzie (CSS).",
+   "version": "1.0.0",
+   "file": "otheme-dino.zip",
+   "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/otheme-dino.zip",
+   "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/otheme-dino.webp"
+  },
+  {
+   "id": "otheme-dracula",
+   "kind": "otheme",
+   "name": "Dracula",
+   "desc": "Motyw nakładki w grach — fioletowe szkło, lawendowe poświaty i różowe akcenty (CSS).",
+   "version": "1.0.0",
+   "file": "otheme-dracula.zip",
+   "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/otheme-dracula.zip",
+   "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/otheme-dracula.webp"
+  },
+  {
    "id": "otheme-ember",
    "kind": "otheme",
    "name": "Ember",
@@ -332,14 +522,44 @@
    "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/otheme-ember.webp"
   },
   {
+   "id": "otheme-emerald",
+   "kind": "otheme",
+   "name": "Emerald",
+   "desc": "Motyw nakładki w grach — szmaragdowe szkło i zielona poświata (CSS).",
+   "version": "1.0.0",
+   "file": "otheme-emerald.zip",
+   "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/otheme-emerald.zip",
+   "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/otheme-emerald.webp"
+  },
+  {
+   "id": "otheme-forest",
+   "kind": "otheme",
+   "name": "Forest",
+   "desc": "Motyw nakładki w grach — leśna zieleń i wilgotne światło (CSS).",
+   "version": "1.0.0",
+   "file": "otheme-forest.zip",
+   "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/otheme-forest.zip",
+   "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/otheme-forest.webp"
+  },
+  {
    "id": "otheme-frost",
    "kind": "otheme",
    "name": "Frost",
-   "desc": "Motyw nakładki w grach — lodowe szkło ze śnieżynką (CSS).",
+   "desc": "Motyw nakładki w grach — lodowe szkło, śnieżynki i kryształowa ramka (CSS).",
    "version": "1.0.0",
    "file": "otheme-frost.zip",
    "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/otheme-frost.zip",
    "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/otheme-frost.webp"
+  },
+  {
+   "id": "otheme-glacier",
+   "kind": "otheme",
+   "name": "Glacier",
+   "desc": "Motyw nakładki w grach — lodowiec: cyjan, turkus i głęboki błękit (CSS).",
+   "version": "1.0.0",
+   "file": "otheme-glacier.zip",
+   "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/otheme-glacier.zip",
+   "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/otheme-glacier.webp"
   },
   {
    "id": "otheme-glass",
@@ -372,6 +592,36 @@
    "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/otheme-holo.webp"
   },
   {
+   "id": "otheme-lava",
+   "kind": "otheme",
+   "name": "Lava",
+   "desc": "Motyw nakładki w grach — lawa: czerwień i pomarańcz w ciemności (CSS).",
+   "version": "1.0.0",
+   "file": "otheme-lava.zip",
+   "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/otheme-lava.zip",
+   "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/otheme-lava.webp"
+  },
+  {
+   "id": "otheme-liquid",
+   "kind": "otheme",
+   "name": "Liquid",
+   "desc": "Motyw nakładki w grach — płynne szkło z błękitnym blaskiem (CSS).",
+   "version": "1.0.0",
+   "file": "otheme-liquid.zip",
+   "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/otheme-liquid.zip",
+   "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/otheme-liquid.webp"
+  },
+  {
+   "id": "otheme-matrix",
+   "kind": "otheme",
+   "name": "Matrix",
+   "desc": "Motyw nakładki w grach — zielony terminal: skanliny i kod (CSS).",
+   "version": "1.0.0",
+   "file": "otheme-matrix.zip",
+   "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/otheme-matrix.zip",
+   "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/otheme-matrix.webp"
+  },
+  {
    "id": "otheme-mono",
    "kind": "otheme",
    "name": "Mono",
@@ -380,6 +630,16 @@
    "file": "otheme-mono.zip",
    "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/otheme-mono.zip",
    "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/otheme-mono.webp"
+  },
+  {
+   "id": "otheme-nebula",
+   "kind": "otheme",
+   "name": "Nebula",
+   "desc": "Motyw nakładki w grach — mgławica: błękit, fiolet i różowe gwiazdy (CSS).",
+   "version": "1.0.0",
+   "file": "otheme-nebula.zip",
+   "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/otheme-nebula.zip",
+   "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/otheme-nebula.webp"
   },
   {
    "id": "otheme-neon",
@@ -392,6 +652,16 @@
    "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/otheme-neon.webp"
   },
   {
+   "id": "otheme-paper",
+   "kind": "otheme",
+   "name": "Paper",
+   "desc": "Motyw nakładki w grach — jasny papier i atrament (CSS).",
+   "version": "1.0.0",
+   "file": "otheme-paper.zip",
+   "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/otheme-paper.zip",
+   "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/otheme-paper.webp"
+  },
+  {
    "id": "otheme-pixel",
    "kind": "otheme",
    "name": "Pixel",
@@ -402,10 +672,20 @@
    "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/otheme-pixel.webp"
   },
   {
+   "id": "otheme-rose",
+   "kind": "otheme",
+   "name": "Róża",
+   "desc": "Motyw nakładki w grach — aksamitna róża: głęboka czerwień i różowe światło (CSS).",
+   "version": "1.0.0",
+   "file": "otheme-rose.zip",
+   "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/otheme-rose.zip",
+   "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/otheme-rose.webp"
+  },
+  {
    "id": "otheme-sakura",
    "kind": "otheme",
    "name": "Sakura",
-   "desc": "Motyw nakładki w grach — jasny róż z płatkiem wiśni (CSS).",
+   "desc": "Motyw nakładki w grach — jasny róż, płatki wiśni i miękkie światło (CSS).",
    "version": "1.0.0",
    "file": "otheme-sakura.zip",
    "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/otheme-sakura.zip",
@@ -432,6 +712,26 @@
    "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/otheme-synthwave.webp"
   },
   {
+   "id": "otheme-vaporwave",
+   "kind": "otheme",
+   "name": "Vaporwave",
+   "desc": "Motyw nakładki w grach — retro fala: róż, fiolet i siatka (CSS).",
+   "version": "1.0.0",
+   "file": "otheme-vaporwave.zip",
+   "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/otheme-vaporwave.zip",
+   "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/otheme-vaporwave.webp"
+  },
+  {
+   "id": "otheme-violet",
+   "kind": "otheme",
+   "name": "Violet",
+   "desc": "Motyw nakładki w grach — fioletowa mgła i jasne akcenty (CSS).",
+   "version": "1.0.0",
+   "file": "otheme-violet.zip",
+   "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/otheme-violet.zip",
+   "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/otheme-violet.webp"
+  },
+  {
    "id": "ptheme-bmw",
    "kind": "ptheme",
    "name": "BMW",
@@ -450,6 +750,16 @@
    "file": "ptheme-compact.zip",
    "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/ptheme-compact.zip",
    "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/ptheme-compact.webp"
+  },
+  {
+   "id": "ptheme-crimson",
+   "kind": "ptheme",
+   "name": "Crimson",
+   "desc": "Motyw paska odtwarzacza — czerwony pasek odtwarzacza z ostrą krawędzią (CSS).",
+   "version": "1.0.0",
+   "file": "ptheme-crimson.zip",
+   "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/ptheme-crimson.zip",
+   "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/ptheme-crimson.webp"
   },
   {
    "id": "ptheme-dino",
@@ -472,6 +782,26 @@
    "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/ptheme-dracula.webp"
   },
   {
+   "id": "ptheme-ember",
+   "kind": "ptheme",
+   "name": "Ember",
+   "desc": "Motyw paska odtwarzacza — rozgrzany pasek odtwarzacza z pomarańczowym żarem (CSS).",
+   "version": "1.0.0",
+   "file": "ptheme-ember.zip",
+   "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/ptheme-ember.zip",
+   "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/ptheme-ember.webp"
+  },
+  {
+   "id": "ptheme-frost",
+   "kind": "ptheme",
+   "name": "Frost",
+   "desc": "Motyw paska odtwarzacza — mroźny pasek odtwarzacza z lodową poświatą (CSS).",
+   "version": "1.0.0",
+   "file": "ptheme-frost.zip",
+   "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/ptheme-frost.zip",
+   "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/ptheme-frost.webp"
+  },
+  {
    "id": "ptheme-glacier",
    "kind": "ptheme",
    "name": "Glacier",
@@ -480,6 +810,26 @@
    "file": "ptheme-glacier.zip",
    "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/ptheme-glacier.zip",
    "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/ptheme-glacier.webp"
+  },
+  {
+   "id": "ptheme-gold",
+   "kind": "ptheme",
+   "name": "Gold",
+   "desc": "Motyw paska odtwarzacza — czarny pasek odtwarzacza ze złotem (CSS).",
+   "version": "1.0.0",
+   "file": "ptheme-gold.zip",
+   "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/ptheme-gold.zip",
+   "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/ptheme-gold.webp"
+  },
+  {
+   "id": "ptheme-holo",
+   "kind": "ptheme",
+   "name": "Holo",
+   "desc": "Motyw paska odtwarzacza — holograficzny pasek odtwarzacza (CSS).",
+   "version": "1.0.0",
+   "file": "ptheme-holo.zip",
+   "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/ptheme-holo.zip",
+   "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/ptheme-holo.webp"
   },
   {
    "id": "ptheme-matrix",
@@ -500,6 +850,26 @@
    "file": "ptheme-mono.zip",
    "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/ptheme-mono.zip",
    "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/ptheme-mono.webp"
+  },
+  {
+   "id": "ptheme-pixel",
+   "kind": "ptheme",
+   "name": "Pixel",
+   "desc": "Motyw paska odtwarzacza — pikselowy pasek odtwarzacza (CSS).",
+   "version": "1.0.0",
+   "file": "ptheme-pixel.zip",
+   "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/ptheme-pixel.zip",
+   "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/ptheme-pixel.webp"
+  },
+  {
+   "id": "ptheme-sakura",
+   "kind": "ptheme",
+   "name": "Sakura",
+   "desc": "Motyw paska odtwarzacza — jasny pasek odtwarzacza w różu (CSS).",
+   "version": "1.0.0",
+   "file": "ptheme-sakura.zip",
+   "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/ptheme-sakura.zip",
+   "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/ptheme-sakura.webp"
   },
   {
    "id": "ptheme-split",
@@ -552,6 +922,16 @@
    "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/qtheme-compact.webp"
   },
   {
+   "id": "qtheme-crimson",
+   "kind": "qtheme",
+   "name": "Crimson",
+   "desc": "Motyw kolejki — ostre czerwone karty z pazurem (CSS).",
+   "version": "1.0.0",
+   "file": "qtheme-crimson.zip",
+   "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/qtheme-crimson.zip",
+   "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/qtheme-crimson.webp"
+  },
+  {
    "id": "qtheme-dino",
    "kind": "qtheme",
    "name": "Pink Dino",
@@ -572,6 +952,26 @@
    "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/qtheme-dracula.webp"
   },
   {
+   "id": "qtheme-ember",
+   "kind": "qtheme",
+   "name": "Ember",
+   "desc": "Motyw kolejki — karty w kolorze żaru z iskrzącym akcentem (CSS).",
+   "version": "1.0.0",
+   "file": "qtheme-ember.zip",
+   "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/qtheme-ember.zip",
+   "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/qtheme-ember.webp"
+  },
+  {
+   "id": "qtheme-frost",
+   "kind": "qtheme",
+   "name": "Frost",
+   "desc": "Motyw kolejki — lodowe karty, numeracja i śnieżne akcenty (CSS).",
+   "version": "1.0.0",
+   "file": "qtheme-frost.zip",
+   "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/qtheme-frost.zip",
+   "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/qtheme-frost.webp"
+  },
+  {
    "id": "qtheme-glacier",
    "kind": "qtheme",
    "name": "Glacier",
@@ -580,6 +980,26 @@
    "file": "qtheme-glacier.zip",
    "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/qtheme-glacier.zip",
    "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/qtheme-glacier.webp"
+  },
+  {
+   "id": "qtheme-gold",
+   "kind": "qtheme",
+   "name": "Gold",
+   "desc": "Motyw kolejki — czarne karty ze złotą ramką (CSS).",
+   "version": "1.0.0",
+   "file": "qtheme-gold.zip",
+   "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/qtheme-gold.zip",
+   "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/qtheme-gold.webp"
+  },
+  {
+   "id": "qtheme-holo",
+   "kind": "qtheme",
+   "name": "Holo",
+   "desc": "Motyw kolejki — tęczowe karty z folią (CSS).",
+   "version": "1.0.0",
+   "file": "qtheme-holo.zip",
+   "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/qtheme-holo.zip",
+   "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/qtheme-holo.webp"
   },
   {
    "id": "qtheme-matrix",
@@ -610,6 +1030,36 @@
    "file": "qtheme-neon.zip",
    "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/qtheme-neon.zip",
    "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/qtheme-neon.webp"
+  },
+  {
+   "id": "qtheme-pixel",
+   "kind": "qtheme",
+   "name": "Pixel",
+   "desc": "Motyw kolejki — pikselowe karty jak w terminalu (CSS).",
+   "version": "1.0.0",
+   "file": "qtheme-pixel.zip",
+   "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/qtheme-pixel.zip",
+   "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/qtheme-pixel.webp"
+  },
+  {
+   "id": "qtheme-sakura",
+   "kind": "qtheme",
+   "name": "Sakura",
+   "desc": "Motyw kolejki — jasne różowe karty z płatkami wiśni (CSS).",
+   "version": "1.0.0",
+   "file": "qtheme-sakura.zip",
+   "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/qtheme-sakura.zip",
+   "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/qtheme-sakura.webp"
+  },
+  {
+   "id": "qtheme-sunset",
+   "kind": "qtheme",
+   "name": "Sunset",
+   "desc": "Motyw kolejki — karty w ciepłych barwach zachodu (CSS).",
+   "version": "1.0.0",
+   "file": "qtheme-sunset.zip",
+   "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/qtheme-sunset.zip",
+   "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/qtheme-sunset.webp"
   },
   {
    "id": "qtheme-synthwave",
@@ -652,6 +1102,16 @@
    "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/theme-bmw.webp"
   },
   {
+   "id": "theme-crimson",
+   "kind": "theme",
+   "name": "Crimson",
+   "desc": "Pełna paleta interfejsu — krwista czerwień i ślady pazurów.",
+   "version": "1.0.0",
+   "file": "theme-crimson.zip",
+   "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/theme-crimson.zip",
+   "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/theme-crimson.webp"
+  },
+  {
    "id": "theme-dino",
    "kind": "theme",
    "name": "Pink Dino",
@@ -670,6 +1130,16 @@
    "file": "theme-dracula.zip",
    "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/theme-dracula.zip",
    "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/theme-dracula.webp"
+  },
+  {
+   "id": "theme-ember",
+   "kind": "theme",
+   "name": "Ember",
+   "desc": "Pełna paleta interfejsu — żar, iskry i pomarańczowy blask.",
+   "version": "1.0.0",
+   "file": "theme-ember.zip",
+   "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/theme-ember.zip",
+   "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/theme-ember.webp"
   },
   {
    "id": "theme-emerald",
@@ -692,6 +1162,26 @@
    "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/theme-frost.webp"
   },
   {
+   "id": "theme-gold",
+   "kind": "theme",
+   "name": "Gold",
+   "desc": "Pełna paleta interfejsu — czerń i złoto z ornamentem.",
+   "version": "1.0.0",
+   "file": "theme-gold.zip",
+   "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/theme-gold.zip",
+   "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/theme-gold.webp"
+  },
+  {
+   "id": "theme-holo",
+   "kind": "theme",
+   "name": "Holo",
+   "desc": "Pełna paleta interfejsu — holograficzna folia i tęczowa ramka.",
+   "version": "1.0.0",
+   "file": "theme-holo.zip",
+   "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/theme-holo.zip",
+   "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/theme-holo.webp"
+  },
+  {
    "id": "theme-matrix",
    "kind": "theme",
    "name": "Matrix",
@@ -712,6 +1202,16 @@
    "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/theme-mono.webp"
   },
   {
+   "id": "theme-pixel",
+   "kind": "theme",
+   "name": "Pixel",
+   "desc": "Pełna paleta interfejsu — retro 8-bit w zielonym terminalu.",
+   "version": "1.0.0",
+   "file": "theme-pixel.zip",
+   "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/theme-pixel.zip",
+   "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/theme-pixel.webp"
+  },
+  {
    "id": "theme-rose",
    "kind": "theme",
    "name": "Rose",
@@ -720,6 +1220,16 @@
    "file": "theme-rose.zip",
    "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/theme-rose.zip",
    "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/theme-rose.webp"
+  },
+  {
+   "id": "theme-sakura",
+   "kind": "theme",
+   "name": "Sakura",
+   "desc": "Pełna paleta interfejsu — jasny róż, płatki wiśni i miękkie światło.",
+   "version": "1.0.0",
+   "file": "theme-sakura.zip",
+   "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/theme-sakura.zip",
+   "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/theme-sakura.webp"
   },
   {
    "id": "theme-sunset",
@@ -762,6 +1272,16 @@
    "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/viz-bmw.webp"
   },
   {
+   "id": "viz-crimson",
+   "kind": "viz",
+   "name": "Crimson",
+   "desc": "Styl wizualizera — ostre ostrza (Crimson).",
+   "version": "1.0.0",
+   "file": "viz-crimson.zip",
+   "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/viz-crimson.zip",
+   "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/viz-crimson.webp"
+  },
+  {
    "id": "viz-dino",
    "kind": "viz",
    "name": "Pink Dino",
@@ -792,6 +1312,16 @@
    "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/viz-dracula.webp"
   },
   {
+   "id": "viz-ember",
+   "kind": "viz",
+   "name": "Ember",
+   "desc": "Styl wizualizera — płomienne słupki (Ember).",
+   "version": "1.0.0",
+   "file": "viz-ember.zip",
+   "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/viz-ember.zip",
+   "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/viz-ember.webp"
+  },
+  {
    "id": "viz-eq",
    "kind": "viz",
    "name": "Eq",
@@ -800,6 +1330,36 @@
    "file": "viz-eq.zip",
    "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/viz-eq.zip",
    "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/viz-eq.webp"
+  },
+  {
+   "id": "viz-frost",
+   "kind": "viz",
+   "name": "Frost",
+   "desc": "Styl wizualizera — lodowe słupki ze szronem (Frost).",
+   "version": "1.0.0",
+   "file": "viz-frost.zip",
+   "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/viz-frost.zip",
+   "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/viz-frost.webp"
+  },
+  {
+   "id": "viz-gold",
+   "kind": "viz",
+   "name": "Gold",
+   "desc": "Styl wizualizera — złote słupki z połyskiem (Gold).",
+   "version": "1.0.0",
+   "file": "viz-gold.zip",
+   "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/viz-gold.zip",
+   "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/viz-gold.webp"
+  },
+  {
+   "id": "viz-holo",
+   "kind": "viz",
+   "name": "Holo",
+   "desc": "Styl wizualizera — tęczowe wstęgi (Holo).",
+   "version": "1.0.0",
+   "file": "viz-holo.zip",
+   "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/viz-holo.zip",
+   "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/viz-holo.webp"
   },
   {
    "id": "viz-matrix",
@@ -820,6 +1380,16 @@
    "file": "viz-mirror.zip",
    "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/viz-mirror.zip",
    "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/viz-mirror.webp"
+  },
+  {
+   "id": "viz-pixel",
+   "kind": "viz",
+   "name": "Pixel",
+   "desc": "Styl wizualizera — bloki 8-bit (Pixel).",
+   "version": "1.0.0",
+   "file": "viz-pixel.zip",
+   "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/viz-pixel.zip",
+   "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/viz-pixel.webp"
   },
   {
    "id": "viz-prism",
@@ -852,6 +1422,16 @@
    "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/viz-reflect.webp"
   },
   {
+   "id": "viz-sakura",
+   "kind": "viz",
+   "name": "Sakura",
+   "desc": "Styl wizualizera — słupki z płatków (Sakura).",
+   "version": "1.0.0",
+   "file": "viz-sakura.zip",
+   "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/viz-sakura.zip",
+   "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/viz-sakura.webp"
+  },
+  {
    "id": "viz-segments",
    "kind": "viz",
    "name": "Segments",
@@ -860,6 +1440,16 @@
    "file": "viz-segments.zip",
    "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/viz-segments.zip",
    "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/viz-segments.webp"
+  },
+  {
+   "id": "viz-sunset",
+   "kind": "viz",
+   "name": "Sunset",
+   "desc": "Styl wizualizera — słupki jak promienie słońca (Sunset).",
+   "version": "1.0.0",
+   "file": "viz-sunset.zip",
+   "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/viz-sunset.zip",
+   "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/viz-sunset.webp"
   },
   {
    "id": "viz-synthwave",
@@ -912,6 +1502,16 @@
    "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/wtheme-borealis.webp"
   },
   {
+   "id": "wtheme-crimson",
+   "kind": "wtheme",
+   "name": "Crimson",
+   "desc": "Motyw widgetu OBS — karta OBS w czerwonej stali (CSS).",
+   "version": "1.0.0",
+   "file": "wtheme-crimson.zip",
+   "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/wtheme-crimson.zip",
+   "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/wtheme-crimson.webp"
+  },
+  {
    "id": "wtheme-dino",
    "kind": "wtheme",
    "name": "Pink Dino",
@@ -932,6 +1532,26 @@
    "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/wtheme-dracula.webp"
   },
   {
+   "id": "wtheme-ember",
+   "kind": "wtheme",
+   "name": "Ember",
+   "desc": "Motyw widgetu OBS — karta OBS z żarem i iskrami (CSS).",
+   "version": "1.0.0",
+   "file": "wtheme-ember.zip",
+   "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/wtheme-ember.zip",
+   "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/wtheme-ember.webp"
+  },
+  {
+   "id": "wtheme-frost",
+   "kind": "wtheme",
+   "name": "Frost",
+   "desc": "Motyw widgetu OBS — lodowa karta OBS ze śnieżnym blaskiem (CSS).",
+   "version": "1.0.0",
+   "file": "wtheme-frost.zip",
+   "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/wtheme-frost.zip",
+   "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/wtheme-frost.webp"
+  },
+  {
    "id": "wtheme-glass",
    "kind": "wtheme",
    "name": "Glass",
@@ -940,6 +1560,26 @@
    "file": "wtheme-glass.zip",
    "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/wtheme-glass.zip",
    "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/wtheme-glass.webp"
+  },
+  {
+   "id": "wtheme-gold",
+   "kind": "wtheme",
+   "name": "Gold",
+   "desc": "Motyw widgetu OBS — czarno-złota karta OBS (CSS).",
+   "version": "1.0.0",
+   "file": "wtheme-gold.zip",
+   "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/wtheme-gold.zip",
+   "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/wtheme-gold.webp"
+  },
+  {
+   "id": "wtheme-holo",
+   "kind": "wtheme",
+   "name": "Holo",
+   "desc": "Motyw widgetu OBS — karta OBS z tęczową folią (CSS).",
+   "version": "1.0.0",
+   "file": "wtheme-holo.zip",
+   "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/wtheme-holo.zip",
+   "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/wtheme-holo.webp"
   },
   {
    "id": "wtheme-liquid",
@@ -980,6 +1620,36 @@
    "file": "wtheme-paper.zip",
    "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/wtheme-paper.zip",
    "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/wtheme-paper.webp"
+  },
+  {
+   "id": "wtheme-pixel",
+   "kind": "wtheme",
+   "name": "Pixel",
+   "desc": "Motyw widgetu OBS — pikselowa karta OBS (CSS).",
+   "version": "1.0.0",
+   "file": "wtheme-pixel.zip",
+   "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/wtheme-pixel.zip",
+   "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/wtheme-pixel.webp"
+  },
+  {
+   "id": "wtheme-sakura",
+   "kind": "wtheme",
+   "name": "Sakura",
+   "desc": "Motyw widgetu OBS — jasna różowa karta OBS z płatkiem (CSS).",
+   "version": "1.0.0",
+   "file": "wtheme-sakura.zip",
+   "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/wtheme-sakura.zip",
+   "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/wtheme-sakura.webp"
+  },
+  {
+   "id": "wtheme-sunset",
+   "kind": "wtheme",
+   "name": "Sunset",
+   "desc": "Motyw widgetu OBS — karta OBS w barwach zachodu (CSS).",
+   "version": "1.0.0",
+   "file": "wtheme-sunset.zip",
+   "url": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/packs/wtheme-sunset.zip",
+   "shot": "https://raw.githubusercontent.com/kaitowicz/bluetube-mods/main/shots/wtheme-sunset.webp"
   },
   {
    "id": "wtheme-synthwave",
